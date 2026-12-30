@@ -1,4 +1,4 @@
-i=0
+i=1
 nombre = int(input("Entrez un nombre : "))
 while nombre!=37 :
     
